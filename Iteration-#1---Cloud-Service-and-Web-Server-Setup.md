@@ -1,4 +1,4 @@
-Iteration #1 
+# Iteration #1 
 
 1. Initial analysis of which cloud service to use. There were several cloud services that were available for us to use eg. Azure, Amazon Web Services, Godaddy. Our group decided to use Amazon Web Services because they gave their users an account with 12 months free access.
 2. Next step was to set up the cloud services account and the web server. In order to set up a dedicated web server on Amazon Web Services (AWS), we needed to create an account and install and set up the web servers (IIS and Apache Tomcat).
