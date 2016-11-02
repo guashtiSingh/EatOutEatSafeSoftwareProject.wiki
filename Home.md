@@ -27,4 +27,4 @@ https://drive.google.com/open?id=0BzTpM-hYIpBhTEdFTHRWTm00OFk
 2. Complete the login and signup of a user.
 3. Complete the functionality of commenting on a particular restaurant.
 4. Enable user to add rating for a restaurant and also review. 
-
+5. Testing all the functionalities mentioned above in both iterations
